@@ -1,10 +1,10 @@
 {
-  "comprobada_en": "2026-12-13T09:20:00Z",
+  "comprobada_en": "2026-12-14T01:26:17Z",
   "actualizada_en": "2026-10-26T19:08:37Z",
   "origen": "http://143.47.50.252:5000/getEPG",
-  "etag": "\"1797152406.4971702-53263483-3892513982\"",
-  "ultima_modificacion": "Sun, 13 Dec 2026 09:00:06 GMT",
-  "bytes_origen": 53263483,
-  "bytes_espejo": 6041293,
-  "canales": 92251
+  "etag": "\"1797210006.7150102-53618314-3892513982\"",
+  "ultima_modificacion": "Mon, 14 Dec 2026 01:00:06 GMT",
+  "bytes_origen": 53618314,
+  "bytes_espejo": 6045768,
+  "canales": 93316
 }
