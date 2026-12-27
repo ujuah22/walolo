@@ -1,9 +1,9 @@
 {
-  "comprobada_en": "2026-12-27T01:05:00Z",
+  "comprobada_en": "2026-12-27T07:54:51Z",
   "actualizada_en": "2026-10-26T19:08:37Z",
   "origen": "http://143.47.50.252:5000/getEPG",
-  "etag": "\"1798333206.6532378-54056432-3892513982\"",
-  "ultima_modificacion": "Sun, 27 Dec 2026 01:00:06 GMT",
+  "etag": "\"1798347606.9484456-54056432-3892513982\"",
+  "ultima_modificacion": "Sun, 27 Dec 2026 05:00:06 GMT",
   "bytes_origen": 54056432,
   "bytes_espejo": 6274982,
   "canales": 95227
